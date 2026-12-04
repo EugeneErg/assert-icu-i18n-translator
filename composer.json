@@ -6,7 +6,7 @@
     "keywords": ["validation", "assert", "i18n", "icu", "translation"],
     "require": {
         "php": "^8.3",
-        "eugene-erg/assert": "^0.5",
+        "eugene-erg/assert": "^0.5 || ^0.6 || ^0.7",
         "eugene-erg/icu-i18n-translator": "^4.6"
     },
     "require-dev": {
