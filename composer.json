@@ -3,10 +3,16 @@
     "description": "Messages of eugene-erg/assert in any language, machine-translated with eugene-erg/icu-i18n-translator",
     "type": "library",
     "license": "MIT",
-    "keywords": ["validation", "assert", "i18n", "icu", "translation"],
+    "keywords": [
+        "validation",
+        "assert",
+        "i18n",
+        "icu",
+        "translation"
+    ],
     "require": {
         "php": "^8.3",
-        "eugene-erg/assert": "^0.5 || ^0.6 || ^0.7 || ^0.8 || ^0.9 || ^0.10",
+        "eugene-erg/assert": "^0.20 || ^0.21",
         "eugene-erg/icu-i18n-translator": "^4.6"
     },
     "require-dev": {
@@ -43,6 +49,11 @@
         "test": "phpunit",
         "coverage": "phpunit --coverage-text --coverage-html=var/coverage",
         "infection": "infection --threads=max --show-mutations",
-        "check": ["@cs", "@stan", "@test", "@infection"]
+        "check": [
+            "@cs",
+            "@stan",
+            "@test",
+            "@infection"
+        ]
     }
 }
