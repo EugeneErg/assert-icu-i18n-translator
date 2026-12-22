@@ -35,7 +35,7 @@ new IcuMessageFormatter(
 );
 ```
 
-The translator needs its repositories and at least one provider (DeepL, Google, an LLM...). See the [ICU i18n translator docs](https://eugeneerg.github.io/icu-i18n-docs/). Field paths such as `items[1].qty` are not translated.
+The translator needs its repositories and at least one provider (DeepL, Google, an LLM...). See the [ICU i18n translator docs](https://eugeneerg.github.io/docs/icu-i18n/). Field paths such as `items[1].qty` are not translated.
 
 ## Development
 
