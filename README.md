@@ -42,3 +42,7 @@ The translator needs its repositories and at least one provider (DeepL, Google, 
 ```bash
 composer check   # php-cs-fixer, PHPStan (level max + strict rules), PHPUnit, Infection (100% MSI)
 ```
+
+## License
+
+[MIT](LICENSE)

@@ -2,7 +2,13 @@
     "name": "eugene-erg/assert-icu-i18n-translator",
     "description": "Messages of eugene-erg/assert in any language, machine-translated with eugene-erg/icu-i18n-translator",
     "type": "library",
+    "homepage": "https://eugeneerg.github.io/docs/assert/packages/icu-i18n-translator",
     "license": "MIT",
+    "support": {
+        "docs": "https://eugeneerg.github.io/docs/assert/packages/icu-i18n-translator",
+        "issues": "https://github.com/EugeneErg/assert-icu-i18n-translator/issues",
+        "source": "https://github.com/EugeneErg/assert-icu-i18n-translator"
+    },
     "keywords": [
         "validation",
         "assert",
@@ -12,7 +18,7 @@
     ],
     "require": {
         "php": "^8.3",
-        "eugene-erg/assert": "^0.20 || ^0.21 || ^0.22 || ^0.23 || ^0.24",
+        "eugene-erg/assert": "^0.24 || ^1.0",
         "eugene-erg/icu-i18n-translator": "^4.6"
     },
     "require-dev": {
