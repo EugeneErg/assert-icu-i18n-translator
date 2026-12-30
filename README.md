@@ -43,6 +43,8 @@ The translator needs its repositories and at least one provider (DeepL, Google, 
 composer check   # php-cs-fixer, PHPStan (level max + strict rules), PHPUnit, Infection (100% MSI)
 ```
 
+What changed in each version: [releases](https://github.com/EugeneErg/assert-icu-i18n-translator/releases).
+
 ## License
 
 [MIT](LICENSE)
