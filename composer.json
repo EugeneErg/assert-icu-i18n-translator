@@ -19,7 +19,7 @@
     "require": {
         "php": "^8.3",
         "eugene-erg/assert": "^0.24 || ^1.0",
-        "eugene-erg/icu-i18n-translator": "^4.6"
+        "eugene-erg/icu-i18n-translator": "^5.0"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.95",

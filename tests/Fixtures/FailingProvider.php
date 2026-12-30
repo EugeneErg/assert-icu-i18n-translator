@@ -4,8 +4,9 @@ declare(strict_types=1);
 
 namespace EugeneErg\AssertIcuI18nTranslator\Tests\Fixtures;
 
+use EugeneErg\IcuI18nTranslator\DataTransferObjects\TranslationRequest;
+use EugeneErg\IcuI18nTranslator\DataTransferObjects\TranslationResult;
 use EugeneErg\IcuI18nTranslator\TranslatorInterface;
-use EugeneErg\IcuI18nTranslator\ValueObjects\Translated;
 use Override;
 use LogicException;
 
@@ -15,15 +16,9 @@ use LogicException;
 final class FailingProvider implements TranslatorInterface
 {
     #[Override]
-    public function translate(array $pattern, string $fromLocale, string $toLocale, ?string $context = null): array
+    public function translate(TranslationRequest $request): TranslationResult
     {
         throw new LogicException('The service is down.');
-    }
-
-    #[Override]
-    public function translateWithDetect(array $pattern, string $toLocale, ?string $context = null): Translated
-    {
-        throw new LogicException('Not called.');
     }
 
     #[Override]
